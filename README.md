@@ -1,6 +1,6 @@
 # MotoQ - Antrean Loket BengkeL Motor Harian
 
-**MotoQ** merupakan sistem manajemen antrean loket bengkel motor harian berbasis desktop yang dibangun dengan konsep pemrograman berorientasi objek (OOP) dan struktur data Queue untuk mengoptimalkan alur registrasi, pemanggilan pelanggan, estimasi waktu tunggu, serta rekapitulasi riwayat servis secara otomatis.
+**MotoQ** adalah aplikasi desktop manajemen antrean berbasis Graphical User Interface (GUI) yang dirancang khusus untuk mengatur alur pelayanan harian di bengkel sepeda motor. Aplikasi ini mengelola pemisahan jalur antrean berdasarkan kategori layanan.
 
 Proyek ini disusun untuk memenuhi **Tugas Akhir Praktikum Pemrograman Dasar 2026**
 
